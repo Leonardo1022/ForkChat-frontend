@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+    --bg:      rgb(212, 163, 115, 0.015);
+    --bg2:     rgb(212, 163, 115, 0.02);
+    --bg3:     rgb(212, 163, 115, 0.03);
+    --bg4:     rgb(212, 163, 115, 0.05);
+    --bg5:     rgb(88, 129, 87, 0.1);
+    --border:  rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --text:    #e8e8ea;
+    --muted:   #6b6b72;
+    --muted2:  #9a9aa3;
+    --accent:  rgb(212, 163, 115);
+    --accent2: rgb(88, 129, 87);
+    --gradient: linear-gradient(135deg, rgb(212, 163, 115), rgb(88, 129, 87));
+    --gradient2: linear-gradient(135deg, var(--accent), var(--green));
+    --green:   #3ecf8e;
+    --red:     #f87171;
+    --code-bg: #0f0f12;
+    --radius:  12px;
+    --font:    'DM Sans', sans-serif;
+    --mono:    'Geist Mono', monospace;
+}
+
+html, body, #app {
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#app {
+    display: flex;
+}
+
+/* Syntax highlight */
+.kw  { color: #c792ea; }
+.fn  { color: #82aaff; }
+.str { color: #c3e88d; }
+.cm  { color: #546e7a; font-style: italic; }
+.num { color: #f78c6c; }
+
+/* Scrollbars globais */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 4px; }
